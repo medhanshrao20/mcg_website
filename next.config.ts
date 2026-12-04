@@ -1,5 +1,9 @@
 import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
 const withNextIntl = createNextIntlPlugin('./i18n/request.ts');
-const nextConfig: NextConfig = { allowedDevOrigins: ['192.168.1.6'], images: { formats: ['image/avif', 'image/webp'] } };
+const nextConfig: NextConfig = {
+  allowedDevOrigins: ['192.168.1.6'],
+  outputFileTracingIncludes: { '/*': ['./messages/**/*.json'] },
+  images: { formats: ['image/avif', 'image/webp'] },
+};
 export default withNextIntl(nextConfig);
