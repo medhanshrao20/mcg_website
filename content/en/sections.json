@@ -1,0 +1,183 @@
+{
+  "identity": [
+    "Political Adviser",
+    "Election Strategist",
+    "Political Psychologist",
+    "Director, MCG",
+    "Author"
+  ],
+  "expertise": [
+    "Election strategy",
+    "Political advisory",
+    "Political communication",
+    "Grassroots and constituency strategy",
+    "Voter behaviour research",
+    "Political psychology",
+    "Leadership development",
+    "Counselling and guidance"
+  ],
+  "principles": [
+    "Non-partisan presentation",
+    "Discretion",
+    "Evidence before assumption",
+    "Ground reality first"
+  ],
+  "levels": [
+    "Gram Panchayat",
+    "Mandal and Zilla Parishad",
+    "Municipal bodies",
+    "State Legislative Assembly",
+    "Lok Sabha and Rajya Sabha"
+  ],
+  "strategy": [
+    "Understanding electoral environments",
+    "Constituency-level assessment",
+    "Voter behaviour research",
+    "Grassroots organisational strategy",
+    "Political communication and messaging",
+    "Campaign planning and resource discipline",
+    "Public perception and leadership positioning",
+    "Electoral research and analysis",
+    "Post-election strategic evaluation"
+  ],
+  "framework": [
+    "Context assessment",
+    "Research and analysis",
+    "Strategic planning",
+    "Communication and organisation",
+    "Implementation",
+    "Evaluation"
+  ],
+  "advisory": [
+    "Strategic consulting and decision support",
+    "Political communication and messaging",
+    "Leadership advisory",
+    "Public perception analysis",
+    "Political environment assessment",
+    "Stakeholder understanding and engagement",
+    "Governance and institutional advisory",
+    "Crisis communication advisory",
+    "Strategic decision-making under uncertainty"
+  ],
+  "psychology": [
+    "Political psychology",
+    "Leadership behaviour",
+    "Decision-making under pressure",
+    "Public perception",
+    "Group and social behaviour",
+    "Political communication",
+    "Leadership development",
+    "Emotional resilience",
+    "Behavioural research"
+  ],
+  "services": [
+    "Career Counselling & Guidance",
+    "Educational Counselling",
+    "Student Counselling",
+    "Competitive Examination Guidance",
+    "Civils / UPSC / APPSC / TGPSC Guidance",
+    "Career Planning & Career Development",
+    "Family Counselling",
+    "Pre-Marital Counselling",
+    "Post-Marital Counselling",
+    "Relationship Counselling",
+    "Parent–Child Counselling",
+    "Behavioural Counselling",
+    "Stress Management Counselling",
+    "Emotional Management Guidance",
+    "Counselling for Teachers & Lecturers",
+    "Counselling for IT & Corporate Employees",
+    "Counselling for Homemakers",
+    "Health & Wellness Counselling",
+    "Medical Counselling & Guidance",
+    "Patient & Family Guidance",
+    "Old-Age Care Guidance",
+    "Lifestyle Management Guidance",
+    "Addiction & Digital/Cellphone-Use Counselling",
+    "Children’s Behaviour & Mindset Guidance",
+    "Personality Development Guidance",
+    "Decision-Making & Problem-Solving Guidance",
+    "Motivation & Goal-Setting Guidance",
+    "Exam Stress Management",
+    "Professional Guidance for Young Doctors"
+  ],
+  "audiences": [
+    "Students and young people",
+    "Professionals",
+    "Leaders and public figures",
+    "Families"
+  ],
+  "process": [
+    "Enquiry",
+    "Acknowledgement",
+    "Initial conversation",
+    "Agreed approach",
+    "Follow-up"
+  ],
+  "approach": [
+    "Respectful listening",
+    "Clear goals",
+    "Practical guidance",
+    "Review"
+  ],
+  "faq": [
+    [
+      "Does MCG guarantee election results?",
+      "No. Outcomes depend on many factors. MCG provides advisory support and does not guarantee results."
+    ],
+    [
+      "Which languages are available?",
+      "English, Telugu and Hindi."
+    ],
+    [
+      "How can I contact MCG?",
+      "Call +91 90007 95151 or use the contact form."
+    ],
+    [
+      "Is the book available?",
+      "Book details will be announced shortly. Please contact MCG for current information."
+    ]
+  ],
+  "legalPrivacy": [
+    "The contact form may collect your name, email address, mobile number, organisation, country, preferred language, enquiry type and message so MCG can respond.",
+    "Access is limited to people handling the enquiry. Contact details are used to respond and are retained as long as necessary to respond to your enquiry.",
+    "The site uses only necessary locale preference and security controls. The form may rely on an email provider and Turnstile when configured. No analytics are enabled by default.",
+    "Do not submit sensitive personal information about children. Contact MCG with questions or requests about information you have submitted.",
+    "You may ask MCG to access, correct or delete information you sent by calling +91 90007 95151. Requests may be subject to legal retention requirements.",
+    "MCG does not intentionally collect personal information from children through this form. This notice may be updated when the website or information practices change."
+  ],
+  "legalTerms": [
+    "Website information is provided for general information and may be updated. No professional relationship is created by visiting the site or sending an enquiry.",
+    "Website text, photographs and book material remain subject to their applicable rights. Do not copy or republish without permission.",
+    "Use the site lawfully and do not interfere with its operation. Governing law details have not been supplied.",
+    "To the extent permitted by applicable law, MCG is not responsible for indirect loss arising from reliance on general website information."
+  ],
+  "legalDisclaimer": [
+    "The website is informational and does not guarantee political or electoral outcomes.",
+    "Counselling and guidance content is not medical advice or emergency care. Contact local emergency services in an immediate emergency.",
+    "The website is presented in a non-partisan manner. An enquiry does not establish a professional relationship."
+  ],
+  "politicalServices": [
+    "Coordination strategies",
+    "Election speech preparation",
+    "Personal guidance and counselling support",
+    "Health counselling",
+    "Election booth-level management",
+    "Collection and analysis of election-related information",
+    "One-to-one meetings with party leaders",
+    "Understanding voter psychology",
+    "Village-level support planning",
+    "Engaging first-time voters",
+    "Meeting arrangement and coordination",
+    "Previous election voting analysis",
+    "Voter sentiment identification",
+    "Media support and social media management",
+    "Leadership development guidance",
+    "Voter data and micro-targeting",
+    "Field force management",
+    "Real-time feedback",
+    "Issue tracking",
+    "Voter behaviour prediction",
+    "Identifying silent trends"
+  ]
+}

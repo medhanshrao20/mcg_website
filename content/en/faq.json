@@ -1,0 +1,150 @@
+{
+  "general": [
+    [
+      "Who leads MCG?",
+      "Dr. B. Naresh Rao is the Director of Medha Counselling and Guidance."
+    ],
+    [
+      "Which languages are available?",
+      "English, Telugu and Hindi."
+    ],
+    [
+      "How can I contact MCG?",
+      "Call +91 90007 95151 or use the contact form."
+    ],
+    [
+      "Is the book available?",
+      "Book details will be announced shortly. Please contact MCG for current information."
+    ]
+  ],
+  "political": [
+    [
+      "Does MCG guarantee election results?",
+      "No. Outcomes depend on many factors. MCG provides advisory support and does not guarantee results."
+    ],
+    [
+      "What does political advisory cover?",
+      "Support can include strategic assessment, communication, leadership decisions and political environment analysis."
+    ],
+    [
+      "At what levels can election strategy be considered?",
+      "The site describes democratic contests from Gram Panchayat through Parliament. Each level has its own dynamics."
+    ],
+    [
+      "Who can enquire about political advisory?",
+      "Elected representatives, aspiring candidates, political organisations and institutions may enquire."
+    ]
+  ],
+  "counselling": [
+    [
+      "What is counselling and guidance?",
+      "It is a structured conversation to reflect on personal, professional or leadership challenges and consider next steps."
+    ],
+    [
+      "Who can seek guidance?",
+      "Students and young people, professionals, leaders and families may enquire."
+    ],
+    [
+      "How do I request a consultation?",
+      "Call MCG or send an enquiry through the contact form."
+    ],
+    [
+      "Is information confidential?",
+      "Information is handled with care and discretion. Confidentiality may be limited by law or a serious risk of harm."
+    ],
+    [
+      "Can I choose my language?",
+      "Enquiries may be made in English, Telugu or Hindi."
+    ],
+    [
+      "How long is a session?",
+      "Session details are confirmed by MCG when you enquire."
+    ],
+    [
+      "Is counselling suitable for emergencies?",
+      "No. It is not emergency or medical care. Contact local emergency services if someone is in immediate danger."
+    ],
+    [
+      "Can leaders or organisations enquire?",
+      "Yes. MCG accepts enquiries about leadership and institutional guidance."
+    ],
+    [
+      "What should I prepare for the first conversation?",
+      "You may share the concern you would like to discuss and any questions about the process."
+    ],
+    [
+      "How are fees decided?",
+      "Fee details are shared by MCG on enquiry."
+    ]
+  ],
+  "director": [
+    [
+      "What is Dr. Rao's role at MCG?",
+      "He is the Director of Medha Counselling and Guidance."
+    ],
+    [
+      "What professional roles are listed on this site?",
+      "Political adviser, election strategist, political psychologist, Director of MCG and author."
+    ],
+    [
+      "What book has Dr. Rao authored?",
+      "Election Winning Strategies from Panchayat to Parliament."
+    ]
+  ],
+  "mcg": [
+    [
+      "What does MCG stand for?",
+      "Medha Counselling and Guidance."
+    ],
+    [
+      "What areas does MCG bring together?",
+      "Political advisory, political psychology, and counselling and guidance."
+    ],
+    [
+      "Who does MCG work with?",
+      "Leaders, institutions and individuals seeking clarity, strategy and support."
+    ]
+  ],
+  "election": [
+    [
+      "Does MCG promise a result?",
+      "No. Electoral outcomes depend on many factors beyond any adviser's control."
+    ],
+    [
+      "What does election strategy consider?",
+      "Research, planning, organisation, communication and evaluation."
+    ],
+    [
+      "Does the approach cover different levels?",
+      "The site describes contests from Gram Panchayat to Parliament; each level has its own dynamics."
+    ]
+  ],
+  "book": [
+    [
+      "What is the book called?",
+      "Election Winning Strategies from Panchayat to Parliament."
+    ],
+    [
+      "Who is the author?",
+      "Dr. B. Naresh Rao."
+    ],
+    [
+      "Where can I get availability details?",
+      "Details will be announced shortly. Please call MCG for current information."
+    ]
+  ],
+  "contact": [
+    [
+      "How can I contact MCG?",
+      "Call +91 90007 95151 or use the contact form."
+    ],
+    [
+      "Which languages can I use?",
+      "English, Telugu and Hindi."
+    ],
+    [
+      "Can I enquire about more than one area?",
+      "Yes. Choose the closest enquiry area and describe your request in the message."
+    ]
+  ]
+}

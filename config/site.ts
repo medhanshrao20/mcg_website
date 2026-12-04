@@ -1,0 +1,12 @@
+export const site = {
+  director: { fullName: 'Dr. B. Naresh Rao', title: 'Political Adviser | Election Strategist | Political Psychologist | Director, MCG | Author', qualifications: null as string[] | null, designationsConfirmed: null as boolean | null, messageText: null as string | null, timeline: null as string[] | null, bioExtended: null as string | null, teluguName: 'డా. బి. నరేష్ రావు', hindiName: 'डॉ. बी. नरेश రావు' },
+  organisation: { name: 'Medha Counselling and Guidance', shortName: 'MCG', teluguName: 'మేధా కౌన్సెలింగ్ అండ్ గైడెన్స్', hindiName: 'मेधा काउंसलिंग एंड गाइडेंस' },
+  phone: '+91 90007 95151', phoneLink: 'tel:+919000795151', whatsappEnabled: true, whatsappLink: `https://wa.me/919000795151?text=${encodeURIComponent('Hi, I need support from Medha Counselling and Guidance.')}`,
+  book: { title: 'Election Winning Strategies from Panchayat to Parliament', cover: '/images/political-hero.jpg', publisher: null as string | null, isbn: null as string | null, publicationDate: null as string | null, pages: null as number | null, language: null as string | null, price: null as string | null, chapters: null as string[] | null, objectives: null as string[] | null, keyConcepts: null as string[] | null, excerpts: null as string[] | null, reviews: null as string[] | null, purchaseLinks: null as string[] | null, media: null as string[] | null, description: null as string | null },
+  mcg: { email: 'medhacounsellingandguidance@gmail.com', address: null as string | null, hours: null as string | null, registrationInfo: null as string | null, foundedYear: null as number | null, affiliations: null as string[] | null },
+  counselling: { sessionFormats: null as string[] | null, fees: null as string | null, languagesOffered: ['English','Telugu','Hindi'], targetGroups: ['Students and young people','Professionals','Leaders and public figures','Families'], helplines: null as string[] | null },
+  insights: { articles: null as string[] | null }, media: { items: null as string[] | null },
+  legal: { governingLaw: null as string | null, retentionPeriod: null as string | null, reviewed: false },
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || null as string | null,
+  contact: { resendConfigured: Boolean(process.env.RESEND_API_KEY && process.env.CONTACT_TO_EMAIL), turnstileConfigured: Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && process.env.TURNSTILE_SECRET_KEY) }
+};
